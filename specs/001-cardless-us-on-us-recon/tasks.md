@@ -61,6 +61,19 @@
 
 ---
 
+## Dashboards (Specification tasks)
+
+- [x] T034 [P] Add dashboard tasks to the spec and tasks list (this file) describing scope and acceptance criteria
+- [x] T035 Create `specs/001-cardless-us-on-us-recon/dashboard.md` that defines dashboard requirements: inputs (summary CSV, breaks CSV), outputs (static HTML), sampling, filters, and retention considerations
+- [x] T036 Create `specs/001-cardless-us-on-us-recon/contracts/dashboard-contract.md` that specifies dashboard input contracts and minimal UI elements required for auditability (summary cards, break sample with traceability links)
+
+### Implementation tasks
+
+- [x] T037 Implement static dashboard generator `src/recon/reports.py` (reads summary & breaks CSVs, outputs static HTML)
+- [x] T038 Add CLI wrapper `src/recon/dashboard.py` to generate dashboard from CSV outputs
+- [ ] T039 Integrate optional dashboard generation into checkpoint wrappers (add `--generate-dashboard` flag and tests)
+---
+
 ## Dependencies & Execution Order
 
 - Setup tasks (T001-T004) run first.

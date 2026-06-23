@@ -1,0 +1,6 @@
+audit_id,date,checkpoint,classification,count
+a5d6d4c6-67c4-4ca4-a0f6-b5c1a009f447,2026-06-22,switch-payments,Status Mismatch,1
+a5d6d4c6-67c4-4ca4-a0f6-b5c1a009f447,2026-06-22,switch-payments,Amount Mismatch,1
+a5d6d4c6-67c4-4ca4-a0f6-b5c1a009f447,2026-06-22,switch-payments,Matched,2
+a5d6d4c6-67c4-4ca4-a0f6-b5c1a009f447,2026-06-22,switch-payments,Missing in Source B,4
+a5d6d4c6-67c4-4ca4-a0f6-b5c1a009f447,2026-06-22,switch-payments,Missing in Source A,2

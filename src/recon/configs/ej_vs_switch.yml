@@ -1,0 +1,8 @@
+source_a: specs/001-cardless-us-on-us-recon/fixtures/ej.csv
+source_b: specs/001-cardless-us-on-us-recon/fixtures/switch.csv
+field_mappings:
+  transaction_id: transaction_id
+  atm_id: atm_id
+  amount: amount
+  status: status
+  timestamp: timestamp

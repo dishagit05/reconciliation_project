@@ -1,0 +1,4 @@
+audit_id,date,checkpoint,classification,count
+419ebb70-7d47-4acf-a14c-ffc2e567febb,2026-06-22,payments-fps,Status Mismatch,4
+419ebb70-7d47-4acf-a14c-ffc2e567febb,2026-06-22,payments-fps,Amount Mismatch,1
+419ebb70-7d47-4acf-a14c-ffc2e567febb,2026-06-22,payments-fps,Missing in Source B,1

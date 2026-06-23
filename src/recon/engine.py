@@ -1,5 +1,6 @@
 import uuid
-from datetime import datetime
+from datetime import datetime, timezone
+from .utils import get_logger
 from typing import List, Tuple
 
 from .loader import load_csv
@@ -19,7 +20,9 @@ class ReconChecker:
         b_recs, b_errors = load_csv(file_b)
 
         audit_id = str(uuid.uuid4())
-        created_at = datetime.utcnow().isoformat() + 'Z'
+        created_at = datetime.now(timezone.utc).isoformat()
+        logger = get_logger()
+        logger.info(f"run.start checkpoint=%s audit_id=%s file_a=%s file_b=%s run_date=%s", self.checkpoint, audit_id, file_a, file_b, run_date)
 
         # primary matches by transaction_id
         amap, bmap = match_by_transaction_id(a_recs, b_recs)
@@ -200,5 +203,6 @@ class ReconChecker:
         write_summary_csv(summary_path, summary_rows)
         write_breaks_csv(breaks_path, breaks)
         write_execution_log(log_path, {'audit_id': audit_id, 'checkpoint': self.checkpoint, 'created_at': created_at})
+        logger.info("run.complete checkpoint=%s audit_id=%s breaks=%d summary_rows=%d", self.checkpoint, audit_id, len(breaks), len(summary_rows))
 
         return {'audit_id': audit_id, 'summary': summary_rows, 'breaks_count': len(breaks)}
