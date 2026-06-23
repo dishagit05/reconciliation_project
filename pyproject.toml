@@ -1,0 +1,14 @@
+[project]
+name = "recon"
+version = "0.1.0"
+description = "Reconciliation engine for Cardless Deposit — Us on Us ATM flow"
+requires-python = ">=3.10"
+
+[project.dependencies]
+pandas = "*"
+python-dateutil = "*"
+click = "*"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"

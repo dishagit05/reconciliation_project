@@ -1,0 +1,8 @@
+audit_id,date,checkpoint,classification,count
+58d802d4-727e-454b-af64-9f5b328a1d2e,2026-06-22,ej-switch,Status Mismatch,3
+58d802d4-727e-454b-af64-9f5b328a1d2e,2026-06-22,ej-switch,Amount Mismatch,1
+58d802d4-727e-454b-af64-9f5b328a1d2e,2026-06-22,ej-switch,Duplicate,1
+58d802d4-727e-454b-af64-9f5b328a1d2e,2026-06-22,ej-switch,Parse Error,1
+58d802d4-727e-454b-af64-9f5b328a1d2e,2026-06-22,ej-switch,Ambiguous,1
+58d802d4-727e-454b-af64-9f5b328a1d2e,2026-06-22,ej-switch,Missing in Source B,1
+58d802d4-727e-454b-af64-9f5b328a1d2e,2026-06-22,ej-switch,Missing in Source A,2
